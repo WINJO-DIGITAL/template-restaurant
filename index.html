@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>The Harbour Kitchen &amp; Grill | Independent Restaurant &amp; Gastropub in Lytham St Annes</title>
+  <meta name="description" content="Seasonal British cooking, wood-fired grills and a proper Sunday roast on the Lytham seafront. View the menu and book a table online. WINJO Digital template preview.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#1E1210">
+  <link rel="canonical" href="https://template-restaurant.vercel.app/">
+  <meta property="og:type" content="restaurant.restaurant">
+  <meta property="og:title" content="The Harbour Kitchen &amp; Grill | Lytham St Annes">
+  <meta property="og:description" content="Seasonal British cooking, wood-fired grills and a proper Sunday roast on the Lytham seafront.">
+  <meta property="og:url" content="https://template-restaurant.vercel.app/">
+  <meta property="og:image" content="https://template-restaurant.vercel.app/assets/og-image.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+
+  <!-- Structured data: Restaurant + FAQPage (rebuilt from site-config.js by app.js) -->
+  <script type="application/ld+json" id="ld-restaurant">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "The Harbour Kitchen & Grill",
+    "url": "https://template-restaurant.vercel.app/",
+    "telephone": "+441253496010",
+    "servesCuisine": ["British", "Gastropub", "Seafood"],
+    "priceRange": "££",
+    "acceptsReservations": true,
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1 Example Quay",
+      "addressLocality": "Lytham St Annes",
+      "addressRegion": "Lancashire",
+      "postalCode": "FY8 1AA",
+      "addressCountry": "GB"
+    }
+  }
+  </script>
+  <script type="application/ld+json" id="ld-faq"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="template-notice" id="template-notice" role="note" hidden></div>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Home">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+          <circle cx="24" cy="24" r="22" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="24" cy="24" r="17" fill="none" stroke="currentColor" stroke-width="0.75" opacity="0.6"/>
+          <path d="M17 13v9a3 3 0 0 0 6 0v-9M20 13v22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M30 13c-2.5 2-3 6-3 9 0 2 1.2 3 3 3v10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name" data-bind="business.name">The Harbour Kitchen &amp; Grill</span>
+          <span class="brand-sub" data-bind="business.category">Independent Restaurant &amp; Gastropub</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="#menu" data-feature="menu">Menu</a>
+        <a href="#highlights" data-feature="highlights">Private Dining</a>
+        <a href="#visit" data-feature="hoursLocation">Hours &amp; Find Us</a>
+        <a href="#reviews" data-feature="reviews">Reviews</a>
+        <a href="#faq" data-feature="faq">FAQ</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-phone" data-tel href="tel:+441253496010">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z"/></svg>
+          <span data-bind="business.phone">01253 496010</span>
+        </a>
+        <a class="btn btn-copper btn-sm" href="#book" data-feature="booking">Book a Table</a>
+      </div>
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile" hidden>
+      <a href="#menu" data-feature="menu">Menu</a>
+      <a href="#highlights" data-feature="highlights">Private Dining</a>
+      <a href="#visit" data-feature="hoursLocation">Hours &amp; Find Us</a>
+      <a href="#reviews" data-feature="reviews">Reviews</a>
+      <a href="#faq" data-feature="faq">FAQ</a>
+      <a href="#book" data-feature="booking">Book a Table</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 1440 800" preserveAspectRatio="xMidYMid slice" focusable="false">
+          <defs>
+            <radialGradient id="glow" cx="70%" cy="35%" r="55%">
+              <stop offset="0" stop-color="#B85D3B" stop-opacity="0.45"/>
+              <stop offset="1" stop-color="#B85D3B" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#2E1C18"/>
+              <stop offset="1" stop-color="#1E1210"/>
+            </linearGradient>
+          </defs>
+          <rect width="1440" height="800" fill="url(#glow)"/>
+          <g stroke="#C98A63" stroke-opacity="0.18" fill="none">
+            <path d="M0 560 Q 180 540 360 560 T 720 560 T 1080 560 T 1440 560"/>
+            <path d="M0 600 Q 180 580 360 600 T 720 600 T 1080 600 T 1440 600"/>
+            <path d="M0 640 Q 180 620 360 640 T 720 640 T 1080 640 T 1440 640"/>
+            <path d="M0 680 Q 180 660 360 680 T 720 680 T 1080 680 T 1440 680"/>
+          </g>
+          <!-- harbour wall / pier -->
+          <path d="M880 470 L1440 440 L1440 470 L880 495 Z" fill="#2A1A16"/>
+          <g fill="#2A1A16">
+            <rect x="1180" y="330" width="26" height="120" rx="3"/>
+            <path d="M1172 330 L1214 330 L1193 300 Z"/>
+            <rect x="1188" y="352" width="10" height="14" fill="#E0A36A" opacity="0.8"/>
+          </g>
+          <!-- moon -->
+          <circle cx="1250" cy="170" r="46" fill="#F3E3CC" opacity="0.12"/>
+          <circle cx="1250" cy="170" r="30" fill="#F3E3CC" opacity="0.18"/>
+        </svg>
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="status-badge" id="status-badge"><span class="status-dot" aria-hidden="true"></span><span id="status-text">Opening hours</span></p>
+          <p class="eyebrow" data-bind="hero.eyebrow">Independent kitchen &amp; gastropub · Lytham seafront</p>
+          <h1 id="hero-title" data-bind="hero.title">Seasonal plates, open fire, and a table by the harbour.</h1>
+          <p class="hero-sub" data-bind="hero.subtitle"></p>
+          <div class="hero-ctas">
+            <a class="btn btn-copper" href="#book" data-feature="booking"><span data-bind="hero.primaryCta">Book a Table</span></a>
+            <a class="btn btn-ghost" href="#menu" data-feature="menu"><span data-bind="hero.secondaryCta">View Menu</span></a>
+          </div>
+          <ul class="hero-stats" id="hero-stats"></ul>
+        </div>
+        <div class="hero-plate" aria-hidden="true">
+          <svg viewBox="0 0 420 420" focusable="false">
+            <defs>
+              <radialGradient id="plate" cx="50%" cy="45%" r="55%">
+                <stop offset="0" stop-color="#FFFDF9"/>
+                <stop offset="0.8" stop-color="#F3EADB"/>
+                <stop offset="1" stop-color="#DCCBB4"/>
+              </radialGradient>
+              <radialGradient id="sauce" cx="50%" cy="50%" r="50%">
+                <stop offset="0" stop-color="#8E3F27"/>
+                <stop offset="1" stop-color="#5E2A1B"/>
+              </radialGradient>
+            </defs>
+            <circle cx="210" cy="210" r="200" fill="none" stroke="#B85D3B" stroke-opacity="0.35" stroke-width="1"/>
+            <circle cx="210" cy="210" r="188" fill="none" stroke="#B85D3B" stroke-opacity="0.15" stroke-width="1" stroke-dasharray="2 6"/>
+            <circle cx="210" cy="214" r="170" fill="#000" opacity="0.25"/>
+            <circle cx="210" cy="210" r="170" fill="url(#plate)"/>
+            <circle cx="210" cy="210" r="132" fill="none" stroke="#C9B79E" stroke-width="1.2"/>
+            <ellipse cx="205" cy="215" rx="78" ry="60" fill="url(#sauce)" opacity="0.9"/>
+            <!-- steak slices -->
+            <g transform="rotate(-18 210 210)">
+              <rect x="150" y="175" width="120" height="26" rx="12" fill="#7A3B2A"/>
+              <rect x="156" y="180" width="108" height="8" rx="4" fill="#A9563A" opacity="0.8"/>
+              <rect x="142" y="208" width="130" height="26" rx="12" fill="#6E3425"/>
+              <rect x="150" y="213" width="114" height="8" rx="4" fill="#9E4E34" opacity="0.8"/>
+              <rect x="156" y="241" width="116" height="24" rx="12" fill="#7A3B2A"/>
+            </g>
+            <!-- veg -->
+            <circle cx="272" cy="160" r="14" fill="#5E7A3A"/>
+            <circle cx="292" cy="180" r="10" fill="#7C9A4E"/>
+            <circle cx="150" cy="262" r="13" fill="#D9A441"/>
+            <circle cx="170" cy="280" r="9" fill="#E3B85A"/>
+            <circle cx="262" cy="268" r="8" fill="#B8452F"/>
+            <!-- herbs -->
+            <g stroke="#4F6B33" stroke-width="2" fill="#6B8A45" stroke-linecap="round">
+              <path d="M232 150 q6 -12 16 -10 q-4 10 -16 10z"/>
+              <path d="M186 290 q-8 10 -18 6 q6 -9 18 -6z"/>
+            </g>
+            <!-- cutlery -->
+            <g stroke="#C9A27A" stroke-width="5" stroke-linecap="round" opacity="0.9">
+              <path d="M36 70 L36 350"/>
+              <path d="M384 70 L384 350"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+      <div class="divider" aria-hidden="true">
+        <svg viewBox="0 0 240 20" focusable="false"><path d="M0 10 H95" /><path d="M145 10 H240"/><path d="M120 2 L128 10 L120 18 L112 10 Z"/></svg>
+      </div>
+    </section>
+
+    <!-- ================= MENU ================= -->
+    <section class="section menu-section" id="menu" data-feature="menu" aria-labelledby="menu-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">From our kitchen</p>
+          <h2 id="menu-heading" data-bind="menu.heading">Our Menu</h2>
+          <p class="section-intro" data-bind="menu.intro"></p>
+        </div>
+
+        <div class="menu-controls">
+          <div class="tabs" id="menu-tabs" role="tablist" aria-label="Menu sections"></div>
+          <div class="chips" id="diet-chips" role="group" aria-label="Filter by dietary requirement"></div>
+        </div>
+
+        <div class="menu-panel" id="menu-panel" role="tabpanel" aria-live="polite"></div>
+        <p class="menu-legend"><span><b>V</b> Vegetarian</span><span><b>VG</b> Vegan</span><span><b>GF</b> Gluten-Free</span><span class="muted">Prices are examples.</span></p>
+      </div>
+    </section>
+
+    <!-- ================= BOOKING ================= -->
+    <section class="section booking-section" id="book" data-feature="booking" aria-labelledby="booking-heading">
+      <div class="container booking-grid">
+        <div class="booking-aside">
+          <p class="eyebrow light">Reservations</p>
+          <h2 id="booking-heading" data-bind="booking.heading">Book a Table</h2>
+          <p data-bind="booking.intro"></p>
+          <ul class="aside-list">
+            <li>Instant on-screen confirmation</li>
+            <li>Tell us about allergies &amp; occasions</li>
+            <li>Prefer to talk? <a data-tel href="tel:+441253496010"><span data-bind="business.phone">01253 496010</span></a></li>
+          </ul>
+          <div class="aside-status"><span class="status-dot" aria-hidden="true"></span><span class="js-status-text"></span></div>
+        </div>
+
+        <form class="booking-card" id="booking-form" novalidate>
+          <ol class="steps" id="booking-steps" aria-label="Booking progress">
+            <li data-step="1"><span>1</span>Guests</li>
+            <li data-step="2"><span>2</span>Date</li>
+            <li data-step="3"><span>3</span>Time</li>
+            <li data-step="4"><span>4</span>Details</li>
+            <li data-step="5"><span>5</span>Contact</li>
+          </ol>
+
+          <!-- Step 1 -->
+          <fieldset class="step" data-step="1">
+            <legend>How many guests?</legend>
+            <div class="guest-picker">
+              <button type="button" class="stepper" id="guests-minus" aria-label="Fewer guests">−</button>
+              <output id="guests-output" for="guests-minus guests-plus" aria-live="polite">2</output>
+              <button type="button" class="stepper" id="guests-plus" aria-label="More guests">+</button>
+            </div>
+            <div class="guest-quick" id="guest-quick" role="group" aria-label="Quick guest selection"></div>
+            <p class="hint" id="large-group-note" data-bind="booking.largeGroupNote"></p>
+          </fieldset>
+
+          <!-- Step 2 -->
+          <fieldset class="step" data-step="2" hidden>
+            <legend>Which day?</legend>
+            <div class="date-quick" id="date-quick" role="group" aria-label="Quick date selection"></div>
+            <label class="field">
+              <span>Or choose a date</span>
+              <input type="date" id="booking-date" name="date">
+            </label>
+            <p class="error" id="date-error" role="alert" hidden></p>
+          </fieldset>
+
+          <!-- Step 3 -->
+          <fieldset class="step" data-step="3" hidden>
+            <legend>Choose a sitting time</legend>
+            <div id="slot-groups"></div>
+            <p class="error" id="time-error" role="alert" hidden>Please choose a time.</p>
+          </fieldset>
+
+          <!-- Step 4 -->
+          <fieldset class="step" data-step="4" hidden>
+            <legend>Anything we should know?</legend>
+            <label class="field">
+              <span>Occasion</span>
+              <select id="booking-occasion" name="occasion"></select>
+            </label>
+            <label class="field">
+              <span>Dietary requirements, allergies or notes <em>(optional)</em></span>
+              <textarea id="booking-notes" name="notes" rows="3" maxlength="400" placeholder="e.g. one gluten-free guest, high chair needed, window table if possible"></textarea>
+            </label>
+          </fieldset>
+
+          <!-- Step 5 -->
+          <fieldset class="step" data-step="5" hidden>
+            <legend>Your contact details</legend>
+            <div class="summary-chip" id="booking-summary"></div>
+            <label class="field">
+              <span>Full name</span>
+              <input type="text" id="booking-name" name="name" autocomplete="name" required>
+            </label>
+            <div class="field-row">
+              <label class="field">
+                <span>Phone</span>
+                <input type="tel" id="booking-phone" name="phone" autocomplete="tel" inputmode="tel" required>
+              </label>
+              <label class="field">
+                <span>Email <em>(optional)</em></span>
+                <input type="email" id="booking-email" name="email" autocomplete="email" inputmode="email">
+              </label>
+            </div>
+            <p class="error" id="contact-error" role="alert" hidden></p>
+          </fieldset>
+
+          <!-- Confirmation -->
+          <div class="step confirmation" data-step="6" hidden tabindex="-1" id="booking-confirmation">
+            <div class="confirm-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="none" stroke="currentColor" stroke-width="2"/><path d="M14 25l7 7 13-15" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Thank you — your table request is ready</h3>
+            <p class="confirm-note">This is a template preview, so nothing has been sent. On a live site this request would go straight to the restaurant.</p>
+            <dl class="confirm-details" id="confirm-details"></dl>
+            <div class="confirm-actions">
+              <a class="btn btn-whatsapp" id="whatsapp-booking" data-feature="whatsappBooking" href="#" target="_blank" rel="noopener">Send Request via WhatsApp</a>
+              <button type="button" class="btn btn-outline" id="booking-reset">Make Another Booking</button>
+            </div>
+          </div>
+
+          <div class="step-nav" id="step-nav">
+            <button type="button" class="btn btn-outline" id="step-back" hidden>Back</button>
+            <button type="button" class="btn btn-copper" id="step-next">Continue</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ================= HIGHLIGHTS ================= -->
+    <section class="section highlights-section" id="highlights" data-feature="highlights" aria-labelledby="highlights-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Make it an occasion</p>
+          <h2 id="highlights-heading">Sunday Roasts &amp; Private Dining</h2>
+        </div>
+        <div class="highlight-grid" id="highlight-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================= HOURS & LOCATION ================= -->
+    <section class="section visit-section" id="visit" data-feature="hoursLocation" aria-labelledby="visit-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Plan your visit</p>
+          <h2 id="visit-heading" data-bind="location.heading">Opening Hours &amp; Find Us</h2>
+        </div>
+        <div class="visit-grid">
+          <div class="card hours-card">
+            <h3>Opening Hours</h3>
+            <table class="hours-table" id="hours-table"><tbody></tbody></table>
+          </div>
+          <div class="card location-card">
+            <div class="map-art" aria-hidden="true">
+              <svg viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice" focusable="false">
+                <rect width="400" height="220" fill="#EFE5D6"/>
+                <path d="M0 150 Q 100 130 200 150 T 400 140 L400 220 L0 220Z" fill="#D9E3E1"/>
+                <g stroke="#D8C8B2" stroke-width="8" fill="none" stroke-linecap="round">
+                  <path d="M-10 60 L410 40"/><path d="M60 -10 L90 230"/><path d="M250 -10 L230 230"/><path d="M-10 110 L410 100"/>
+                </g>
+                <g stroke="#E6D9C6" stroke-width="3" fill="none"><path d="M160 -10 L170 230"/><path d="M330 -10 L340 230"/></g>
+                <g transform="translate(200 92)">
+                  <path d="M0 34 C -18 10 -22 2 -22 -8 A22 22 0 1 1 22 -8 C22 2 18 10 0 34Z" fill="#B85D3B"/>
+                  <circle cx="0" cy="-8" r="8" fill="#FAF6F0"/>
+                </g>
+              </svg>
+            </div>
+            <h3 data-bind="business.name">The Harbour Kitchen &amp; Grill</h3>
+            <address id="address"></address>
+            <p><a data-tel href="tel:+441253496010"><span data-bind="business.phone">01253 496010</span></a> · <a data-mail href="mailto:hello@example.com"><span data-bind="business.email">hello@example.com</span></a></p>
+            <ul class="loc-notes">
+              <li id="loc-parking"></li>
+              <li id="loc-access"></li>
+            </ul>
+            <a class="btn btn-outline btn-sm" id="maps-link" href="#" target="_blank" rel="noopener">Get Directions</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= REVIEWS ================= -->
+    <section class="section reviews-section" id="reviews" data-feature="reviews" aria-labelledby="reviews-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Guest reviews</p>
+          <h2 id="reviews-heading" data-bind="reviews.heading">What Our Guests Say</h2>
+        </div>
+        <div class="review-grid" id="review-grid"></div>
+        <p class="muted center small" data-bind="reviews.sourceNote"></p>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="section faq-section" id="faq" data-feature="faq" aria-labelledby="faq-heading">
+      <div class="container narrow">
+        <div class="section-head">
+          <p class="eyebrow">Good to know</p>
+          <h2 id="faq-heading" data-bind="faq.heading">Common Questions</h2>
+        </div>
+        <div class="accordion" id="faq-accordion"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-name" data-bind="business.name">The Harbour Kitchen &amp; Grill</p>
+        <p class="muted" data-bind="business.tagline"></p>
+      </div>
+      <div>
+        <p class="footer-label">Contact</p>
+        <p><a data-tel href="tel:+441253496010"><span data-bind="business.phone">01253 496010</span></a><br>
+        <a data-mail href="mailto:hello@example.com"><span data-bind="business.email">hello@example.com</span></a></p>
+        <p class="socials"><a data-social="instagram" href="#" target="_blank" rel="noopener">Instagram</a> · <a data-social="facebook" href="#" target="_blank" rel="noopener">Facebook</a></p>
+      </div>
+      <div>
+        <p class="footer-label">Find us</p>
+        <address id="footer-address"></address>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year"></span> <span data-bind="business.legalName"></span>. WINJO Digital Template Preview — example content only.</p>
+      <p><a data-credit href="#"><span data-bind="footer.credit">Website template by WINJO Digital</span></a></p>
+    </div>
+  </footer>
+
+  <nav class="sticky-bar" id="sticky-bar" data-feature="stickyMobileBar" aria-label="Quick actions">
+    <a data-tel href="tel:+441253496010"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.4 11.4 0 0 0 .57 3.6 1 1 0 0 1-.25 1z"/></svg>Call</a>
+    <a href="#menu" data-feature="menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 12h16M4 19h10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Menu</a>
+    <a class="sticky-book" href="#book" data-feature="booking"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Book a Table</a>
+  </nav>
+
+  <script src="/site-config.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+# The Harbour Kitchen & Grill (WINJO Digital Template Preview)
+
+> Example independent restaurant and gastropub on the Lytham seafront, Lytham St Annes, Lancashire.
+> This site is a WINJO Digital template preview: all business details, menus, prices and reviews are example data.
+
+## Key facts (example data)
+- Name: The Harbour Kitchen & Grill
+- Type: Independent restaurant & gastropub; British, gastropub and seafood cuisine
+- Address: 1 Example Quay, Lytham St Annes, Lancashire, FY8 1AA
+- Phone: 01253 496010 (Ofcom drama/demo number)
+- WhatsApp: 07700 900110 (Ofcom drama/demo number)
+- Price range: ££
+- Reservations: online booking widget on the home page, by phone, or via WhatsApp
+
+## Opening hours (example)
+- Monday: Closed
+- Tuesday–Wednesday: 12:00–21:30
+- Thursday: 12:00–22:00
+- Friday: 12:00–23:00
+- Saturday: 11:00–23:00
+- Sunday: 12:00–20:00 (Sunday roast 12:00–19:00)
+
+## Menu sections
+- Starters, Mains, Sunday Roast, Desserts, Drinks — with Vegetarian (V), Vegan (VG) and Gluten-Free (GF) options
+
+## Services
+- Table reservations for up to 12 guests
+- Sunday roasts
+- Private dining in the upstairs Harbour Room (up to 30 guests)
+
+## Pages
+- [Home](https://template-restaurant.vercel.app/): menu, booking, hours, location, reviews and FAQ
