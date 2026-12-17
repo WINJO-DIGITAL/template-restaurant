@@ -165,7 +165,7 @@ window.SITE_CONFIG = {
   /* ---------- Table reservation widget ---------- */
   booking: {
     heading: "Book a Table",
-    intro: "Tell us about your visit and we'll confirm your table. This demo shows a confirmation on screen — nothing is sent anywhere.",
+    intro: "Tell us about your visit and we'll confirm your table. We'll confirm your table as soon as we can.",
     minGuests: 1,
     maxGuests: 12,
     largeGroupNote: "For parties larger than 12, please call us or ask about private dining.",
