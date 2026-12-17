@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://template-restaurant.vercel.app/sitemap.xml
+Sitemap: https://template-restaurant-nu.vercel.app/sitemap.xml

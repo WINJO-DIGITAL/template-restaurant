@@ -37,7 +37,7 @@ window.SITE_CONFIG = {
     instagram: "https://www.instagram.com/",
     facebook: "https://www.facebook.com/",
     mapsUrl: "https://www.google.com/maps/search/?api=1&query=Lytham+St+Annes+seafront",
-    siteUrl: "https://template-restaurant.vercel.app"
+    siteUrl: "https://template-restaurant-nu.vercel.app"
   },
 
   /* ---------- Brand colours & fonts (applied as CSS variables) ---------- */
@@ -84,6 +84,7 @@ window.SITE_CONFIG = {
     subtitle: "Locally landed fish, dry-aged steaks from the grill and a Sunday roast worth planning your week around. Walk-ins welcome at the bar; tables book up fast at weekends.",
     primaryCta: "Book a Table",
     secondaryCta: "View Menu",
+    image: { src: "/assets/images/plated-dish.jpg", alt: "A plated starter with wine glasses on a candlelit restaurant table" },
     stats: [
       { value: "4.8★", label: "Example guest rating" },
       { value: "Daily", label: "Changing specials board" },
@@ -186,7 +187,8 @@ window.SITE_CONFIG = {
       text: "Slow-roasted joints carved to order, towering Yorkshires and gravy made the old-fashioned way. Families, friends and dogs by the fire — book ahead for the best tables.",
       points: ["Served 12:00–19:00", "Vegan Wellington available", "Kids' roast portions"],
       cta: "Book Sunday Lunch",
-      ctaTarget: "#book"
+      ctaTarget: "#book",
+      image: { src: "/assets/images/sunday-roast.jpg", alt: "Sunday roast beef with Yorkshire pudding, roast potatoes, parsnips and gravy" }
     },
     {
       id: "private-dining",
@@ -195,13 +197,15 @@ window.SITE_CONFIG = {
       text: "Our upstairs Harbour Room seats up to 30 guests for birthdays, wakes, work dinners and festive parties, with set menus and a dedicated host.",
       points: ["Up to 30 guests", "Bespoke set menus", "Own sound system & screen"],
       cta: "Enquire About Private Dining",
-      ctaTarget: "#book"
+      ctaTarget: "#book",
+      image: { src: "/assets/images/dining-room.jpg", alt: "Warmly lit restaurant dining room with laid tables" }
     }
   ],
 
   /* ---------- Location card extras ---------- */
   location: {
     heading: "Opening Hours & Find Us",
+    image: { src: "/assets/images/cocktails.jpg", alt: "Three colourful cocktails lined up on a wooden bar" },
     parking: "Pay & display car park a short walk away; free on-street parking after 6pm (example).",
     access: "Step-free entrance, accessible WC and a dog-friendly bar area (example)."
   },
@@ -232,6 +236,7 @@ window.SITE_CONFIG = {
 
   /* ---------- Footer ---------- */
   footer: {
+    photoCredits: "Example photos: Unsplash (Unsplash License); Sunday roast by Acabashi via Wikimedia Commons (CC BY-SA 4.0).",
     credit: "Website template by WINJO Digital",
     creditUrl: "https://winjodigital.co.uk"
   }

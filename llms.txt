@@ -29,4 +29,4 @@
 - Private dining in the upstairs Harbour Room (up to 30 guests)
 
 ## Pages
-- [Home](https://template-restaurant.vercel.app/): menu, booking, hours, location, reviews and FAQ
+- [Home](https://template-restaurant-nu.vercel.app/): menu, booking, hours, location, reviews and FAQ

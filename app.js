@@ -164,6 +164,28 @@
     }).join("");
   }
 
+  /* ---------- photos (from config) ---------- */
+  function setImg(sel, img) {
+    var el = $(sel);
+    if (!el) return;
+    if (img && img.src) {
+      el.src = img.src;
+      el.alt = img.alt || "";
+    } else {
+      var fig = el.closest("figure");
+      (fig || el).remove();
+    }
+  }
+  function renderPhotos() {
+    setImg("#hero-photo-img", C.hero && C.hero.image);
+    setImg("#location-photo-img", C.location && C.location.image);
+    var pc = $("#photo-credits");
+    if (pc) {
+      var t = C.footer && C.footer.photoCredits;
+      if (t) pc.textContent = t; else pc.remove();
+    }
+  }
+
   /* ---------- hero stats ---------- */
   function renderStats() {
     var ul = $("#hero-stats");
@@ -424,6 +446,54 @@
         wa.href = "https://wa.me/" + B.whatsappIntl + "?text=" + encodeURIComponent(msg);
       }
       showStep(6);
+      sendBooking();
+    }
+
+    function setConfirm(note, status, kind) {
+      var n = $("#confirm-note"), st = $("#confirm-status");
+      if (n) n.textContent = note;
+      if (st) { st.textContent = status || ""; st.className = "confirm-status" + (kind ? " is-" + kind : ""); }
+    }
+
+    function sendBooking() {
+      setConfirm("Sending your booking request…", "");
+      var payload = {
+        name: state.name,
+        phone: state.phone,
+        email: state.email,
+        guests: state.guests,
+        date: longDate(state.date),
+        time: state.time,
+        sitting: state.sitting,
+        occasion: state.occasion,
+        notes: state.notes,
+        business: B.name || "",
+        _hp: ($("#booking-hp") || {}).value || ""
+      };
+      var fallback = "If you prefer, you can also send it via WhatsApp or call " + (B.phone || "us") + ".";
+      if (typeof fetch !== "function") {
+        setConfirm("Your booking request is ready.", fallback);
+        return;
+      }
+      fetch("/api/enquiry", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload)
+      }).then(function (r) {
+        return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, body: j }; });
+      }).then(function (res) {
+        if (res.ok && res.body && res.body.ok) {
+          if (res.body.mode === "demo") {
+            setConfirm("This is a template preview, so nothing has been sent. On a live site this request is emailed straight to the restaurant.", "Demo mode", "demo");
+          } else {
+            setConfirm("Your booking request has been sent to " + (B.shortName || B.name || "the restaurant") + ". We'll be in touch to confirm your table.", "Request sent", "ok");
+          }
+        } else {
+          setConfirm("Sorry, your booking request could not be sent.", fallback, "error");
+        }
+      }).catch(function () {
+        setConfirm("Sorry, your booking request could not be sent.", fallback, "error");
+      });
     }
 
     $("#step-next").addEventListener("click", function () {
@@ -466,8 +536,11 @@
     var grid = $("#highlight-grid");
     if (!grid) return;
     grid.innerHTML = (C.highlights || []).map(function (h, i) {
-      return '<article class="highlight' + (i % 2 ? " alt" : "") + '" id="' + esc(h.id || "highlight-" + i) + '">' +
-        '<div class="highlight-art" aria-hidden="true">' + (i % 2 ? ART.dining : ART.roast) + "</div>" +
+      return '<article class="highlight' + (i % 2 ? " alt" : "") + (h.image && h.image.src ? " has-photo" : "") + '" id="' + esc(h.id || "highlight-" + i) + '">' +
+        (h.image && h.image.src
+          ? '<div class="highlight-photo"><img src="' + esc(h.image.src) + '" alt="' + esc(h.image.alt || h.title) + '" loading="lazy" decoding="async"></div>'
+          : '<div class="highlight-art" aria-hidden="true">' + (i % 2 ? ART.dining : ART.roast) + "</div>") +
+        (h.image && h.image.src ? '<div class="highlight-shade" aria-hidden="true"></div>' : "") +
         '<p class="eyebrow">' + esc(h.eyebrow) + "</p><h3>" + esc(h.title) + "</h3><p>" + esc(h.text) + "</p>" +
         ((h.points || []).length ? "<ul>" + h.points.map(function (p) { return "<li>" + esc(p) + "</li>"; }).join("") + "</ul>" : "") +
         (h.cta ? '<a class="btn ' + (i % 2 ? "btn-ghost" : "btn-copper") + '" href="' + esc(h.ctaTarget || "#book") + '">' + esc(h.cta) + "</a>" : "") +
@@ -547,6 +620,7 @@
     renderStatus();
     renderHours();
     renderStats();
+    renderPhotos();
     initMenu();
     initBooking();
     renderHighlights();

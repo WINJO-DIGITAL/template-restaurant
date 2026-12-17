@@ -221,7 +221,7 @@ address { font-style: normal; }
 .highlight.alt { background: #3A221C; }
 .highlight.alt::before { background: radial-gradient(circle at 15% 15%, rgba(208, 138, 99, 0.45), transparent 55%); }
 .highlight-art { position: absolute; top: 26px; right: 26px; width: 130px; opacity: 0.9; }
-.highlight > *:not(.highlight-art) { position: relative; }
+.highlight > *:not(.highlight-art):not(.highlight-photo):not(.highlight-shade) { position: relative; }
 .highlight h3 { color: #fff; font-size: clamp(1.8rem, 3vw, 2.4rem); }
 .highlight p { color: var(--on-dark-muted); }
 .highlight .eyebrow { color: #E3AE8C; }
@@ -318,4 +318,37 @@ address { font-style: normal; }
   .hero-ctas .btn { flex: 1 1 100%; }
   .hero-plate { display: none; }
   .confirm-actions .btn { width: 100%; }
+}
+
+/* ---------- Photography ---------- */
+.hero-photo { position: relative; margin: 0; justify-self: center; width: min(460px, 100%); aspect-ratio: 4 / 5; border-radius: 230px 230px 22px 22px; overflow: hidden; border: 1px solid rgba(201, 138, 99, 0.45); box-shadow: 0 30px 60px -24px rgba(0,0,0,0.6); }
+.hero-photo::after { content: ""; position: absolute; inset: 12px; border: 1px solid rgba(250, 246, 240, 0.35); border-radius: 220px 220px 14px 14px; pointer-events: none; }
+.hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 55% 50%; display: block; }
+
+.highlight.has-photo { padding-top: 240px; }
+.highlight-photo { position: absolute; inset: 0; z-index: 0; }
+.highlight-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.highlight-shade { position: absolute; inset: 0; z-index: 0; background: linear-gradient(180deg, rgba(30, 18, 16, 0.15) 0%, rgba(30, 18, 16, 0.72) 45%, rgba(30, 18, 16, 0.94) 100%); }
+.highlight.has-photo::before { display: none; }
+.highlight.has-photo > *:not(.highlight-photo):not(.highlight-shade) { position: relative; z-index: 1; }
+.highlight.has-photo li { background: rgba(30, 18, 16, 0.45); }
+
+.location-photo { margin: 0 0 20px; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); aspect-ratio: 16 / 9; }
+.location-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* ---------- Booking confirmation status ---------- */
+.confirm-status { font-size: 0.82rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; margin: -6px 0 8px; color: var(--muted); }
+.confirm-status.is-ok { color: var(--ok); }
+.confirm-status.is-error { color: #A3301F; text-transform: none; letter-spacing: 0; font-size: 0.92rem; }
+.hp-field { position: absolute !important; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.booking-card { position: relative; }
+.photo-credits { font-size: 0.78rem; opacity: 0.8; }
+
+@media (max-width: 980px) {
+  .hero-photo { width: min(380px, 84vw); aspect-ratio: 5 / 4; border-radius: 22px; margin-top: 8px; }
+  .hero-photo::after { border-radius: 14px; }
+}
+@media (max-width: 560px) {
+  .hero-photo { width: 100%; aspect-ratio: 16 / 10; }
+  .highlight.has-photo { padding-top: 200px; }
 }
